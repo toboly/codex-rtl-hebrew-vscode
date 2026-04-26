@@ -1,10 +1,12 @@
-# Codex RTL Hebrew
+# Codex RTL Hebrew for VS Code
 
 Tools for keeping Hebrew and other RTL text readable inside the OpenAI Codex VS Code panel.
 
 As of April 26, 2026, the local build `openai.chatgpt-26.5422.30944-darwin-x64` renders Hebrew correctly in native mode, so no patch is preferred on that build. This repo keeps the patch workflow available for older or regressed builds.
 
 This project is intended for users who see Hebrew rendered left-to-right, mixed punctuation in the wrong place, or broken RTL alignment in the Codex VS Code panel.
+
+Suggested public repository name: `codex-rtl-hebrew-vscode`
 
 ## Recommended first step
 

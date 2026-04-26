@@ -1,7 +1,7 @@
 {
-  "name": "codex-rtl-hebrew",
-  "displayName": "Codex RTL Hebrew",
-  "description": "Helps Hebrew and other RTL text render correctly in the OpenAI Codex VS Code panel.",
+  "name": "codex-rtl-hebrew-vscode",
+  "displayName": "Codex RTL Hebrew for VS Code",
+  "description": "Helps Hebrew and other RTL text render correctly in the OpenAI Codex VS Code panel for VS Code users.",
   "version": "0.2.0",
   "publisher": "local",
   "license": "MIT",
@@ -23,7 +23,7 @@
   ],
   "main": "./src/extension.js",
   "bin": {
-    "codex-rtl-hebrew": "./scripts/status.js"
+    "codex-rtl-hebrew-vscode": "./scripts/status.js"
   },
   "scripts": {
     "apply": "node ./scripts/apply-patch.js",

@@ -1,9 +1,9 @@
 ---
-name: codex-rtl-hebrew
+name: codex-rtl-hebrew-vscode
 description: Fix Hebrew and other RTL text rendering in the OpenAI Codex VS Code panel by applying, checking, or restoring a local RTL patch to the installed Codex extension webview. Use when Hebrew appears left-to-right, mixed Hebrew/English messages are hard to read, or the Codex VS Code extension was updated and needs the RTL patch reapplied.
 ---
 
-# Codex RTL Hebrew
+# Codex RTL Hebrew for VS Code
 
 Use this skill when the user wants Hebrew/RTL text in the OpenAI Codex VS Code panel to render right-to-left.
 
