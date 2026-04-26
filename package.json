@@ -1,10 +1,17 @@
 {
   "name": "codex-rtl-hebrew",
   "displayName": "Codex RTL Hebrew",
-  "description": "Adds Hebrew/RTL display support to the OpenAI Codex VS Code panel.",
+  "description": "Helps Hebrew and other RTL text render correctly in the OpenAI Codex VS Code panel.",
   "version": "0.2.0",
   "publisher": "local",
   "license": "MIT",
+  "keywords": [
+    "codex",
+    "hebrew",
+    "rtl",
+    "vscode",
+    "openai"
+  ],
   "engines": {
     "vscode": "^1.96.0"
   },
