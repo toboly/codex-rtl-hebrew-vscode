@@ -1,0 +1,52 @@
+{
+  "name": "codex-rtl-hebrew",
+  "displayName": "Codex RTL Hebrew",
+  "description": "Adds Hebrew/RTL display support to the OpenAI Codex VS Code panel.",
+  "version": "0.2.0",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "bin": {
+    "codex-rtl-hebrew": "./scripts/status.js"
+  },
+  "scripts": {
+    "apply": "node ./scripts/apply-patch.js",
+    "restore": "node ./scripts/restore-patch.js",
+    "status": "node ./scripts/status.js"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "codexRtlHebrew.applyPatch",
+        "title": "Codex RTL Hebrew: Apply RTL Patch"
+      },
+      {
+        "command": "codexRtlHebrew.restorePatch",
+        "title": "Codex RTL Hebrew: Restore Original Codex Files"
+      },
+      {
+        "command": "codexRtlHebrew.status",
+        "title": "Codex RTL Hebrew: Show Patch Status"
+      }
+    ],
+    "configuration": {
+      "title": "Codex RTL Hebrew",
+      "properties": {
+        "codexRtlHebrew.autoApply": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically re-apply the RTL patch to the installed OpenAI Codex extension when VS Code starts."
+        }
+      }
+    }
+  }
+}
